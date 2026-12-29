@@ -5,6 +5,9 @@
 > It does **not** represent the original internal development repository structure.  
 > All content is provided for academic research into AI agent systems architecture.
 
+
+![ClaudeReverEng Architecture](docs/architecture.svg)
+
 ## Overview
 
 This repository provides comprehensive analysis and documentation of Anthropic's Claude Code CLI tool, reconstructed through static source code analysis. The documentation covers the complete architecture of this sophisticated AI-powered development environment.
