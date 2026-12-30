@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+<title id="t">ClaudeReverEng: main folders</title>
+<desc id="d">50 files · 1.1 MB. 06-ui-framework/ 8 files; 02-tool-system/ 7 files; 05-multi-agent-system/ 7 files; 07-architecture-overview/ 7 files; 01-agentic-loop/ 6 files; 04-mcp-integration/ 6 files; 03-permission-system/ 3 files; (files at this level) 6 files.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}.bg{fill:#fff;stroke:#d0d7de}.h{font-size:21px;font-weight:700;fill:#1f2328}.s{font-size:14px;fill:#59636e}.k{font-size:14px;fill:#1f2328;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.v{font-size:13px;fill:#59636e}.t{fill:#eaeef2}.b{fill:#0969da}@media(prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#3d444d}.h,.k{fill:#f0f6fc}.s,.v{fill:#9198a1}.t{fill:#212830}.b{fill:#4493f8}}</style>
+<rect class="bg" x=".5" y=".5" width="899" height="439" rx="10"/>
+<text class="h" x="28" y="42">ClaudeReverEng</text>
+<text class="s" x="28" y="66">50 files · 1.1 MB</text>
+<text class="s" x="28" y="94">Main folders</text>
+<text class="k" x="28" y="132">06-ui-framework/</text><rect class="t" x="390" y="121" width="300" height="12" rx="3"/><rect class="b" x="390" y="121" width="300.0" height="12" rx="3"/><text class="v" x="706" y="132">8 files · 246 KB</text>
+<text class="k" x="28" y="170">02-tool-system/</text><rect class="t" x="390" y="159" width="300" height="12" rx="3"/><rect class="b" x="390" y="159" width="262.5" height="12" rx="3"/><text class="v" x="706" y="170">7 files · 149 KB</text>
+<text class="k" x="28" y="208">05-multi-agent-system/</text><rect class="t" x="390" y="197" width="300" height="12" rx="3"/><rect class="b" x="390" y="197" width="262.5" height="12" rx="3"/><text class="v" x="706" y="208">7 files · 233 KB</text>
+<text class="k" x="28" y="246">07-architecture-overview/</text><rect class="t" x="390" y="235" width="300" height="12" rx="3"/><rect class="b" x="390" y="235" width="262.5" height="12" rx="3"/><text class="v" x="706" y="246">7 files · 176 KB</text>
+<text class="k" x="28" y="284">01-agentic-loop/</text><rect class="t" x="390" y="273" width="300" height="12" rx="3"/><rect class="b" x="390" y="273" width="225.0" height="12" rx="3"/><text class="v" x="706" y="284">6 files · 88 KB</text>
+<text class="k" x="28" y="322">04-mcp-integration/</text><rect class="t" x="390" y="311" width="300" height="12" rx="3"/><rect class="b" x="390" y="311" width="225.0" height="12" rx="3"/><text class="v" x="706" y="322">6 files · 134 KB</text>
+<text class="k" x="28" y="360">03-permission-system/</text><rect class="t" x="390" y="349" width="300" height="12" rx="3"/><rect class="b" x="390" y="349" width="112.5" height="12" rx="3"/><text class="v" x="706" y="360">3 files · 84 KB</text>
+<text class="k" x="28" y="398">(files at this level)</text><rect class="t" x="390" y="387" width="300" height="12" rx="3"/><rect class="b" x="390" y="387" width="225.0" height="12" rx="3"/><text class="v" x="706" y="398">6 files · 65 KB</text>
+</svg>
